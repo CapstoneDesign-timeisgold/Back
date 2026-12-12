@@ -53,7 +53,7 @@ back/
 
 ## 개발 기록과 배포
 
-- [개발과 운영 안내](back/docs/README.md): 변경 기록, 약속 참여와 정산 규칙, API, DB 적용, 테스트 및 Nginx 배포 절차
+- [개발과 운영 안내](back/docs/README.md): 변경 기록, 약속 참여, 정산 규칙, API, DB 적용, 테스트 및 Nginx 배포 절차
 - [프로젝트 전체 저장소](https://github.com/CapstoneDesign-timeisgold)
 
 ## 포트폴리오
